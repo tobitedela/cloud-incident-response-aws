@@ -11,7 +11,7 @@ Suspicious Secure Shell (SSH) activity was detected on a Linux-based EC2 instanc
 ---
 
 ## [Actions Taken](report/steps-by-step-walkthrough-with-screenshots.pdf)
-
+📄 **Note:** GitHub may not render this PDF inline. Click **Download** to view the full step-by-step walkthrough with screenshots.
 ### 1. Evidence Preservation
 - Created an Identity and Access Management (IAM) role allowing EC2 to upload logs to Amazon Simple Storage Service (S3).
 - Exported system logs using `journalctl` to capture historical activity.
