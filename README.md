@@ -56,7 +56,7 @@ Suspicious Secure Shell (SSH) activity was detected on a Linux-based EC2 instanc
 ## Architecture
 The diagram below illustrates the end-to-end incident response and automation flow.
 
-![Architecture Diagram](diagrams/aws-incident-architecture.png)
+![Architecture Diagram](/aws-incident-architecture.png)
 
 ---
 
